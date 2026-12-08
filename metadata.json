@@ -1,0 +1,6 @@
+{
+  "name": "Simulados TJ-SP — Escrevente Técnico Judiciário",
+  "description": "Aplicação completa para treinamento de simulados do concurso de Escrevente Técnico Judiciário do TJ-SP (Banca Vunesp - Edital TJSP2607), com cronômetro de 5h, folha de redação de 30 linhas, apuração oficial por blocos, revisão comentada e importador JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

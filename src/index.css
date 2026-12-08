@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle lined paper background for the Vunesp 30-line essay editor */
+.essay-sheet-lines {
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(2rem - 1px),
+    rgba(148, 163, 184, 0.28) calc(2rem - 1px),
+    rgba(148, 163, 184, 0.28) 2rem
+  );
+  background-size: 100% 2rem;
+  line-height: 2rem;
+}
+
+.dark .essay-sheet-lines {
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(2rem - 1px),
+    rgba(148, 163, 184, 0.16) calc(2rem - 1px),
+    rgba(148, 163, 184, 0.16) 2rem
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
